@@ -1,5 +1,9 @@
 # [Material Dashboard React Aspnet](https://www.creative-tim.com/live/material-dashboard-react-asp-net) [![Tweet](https://img.shields.io/twitter/url/http/shields.io.svg?style=social&logo=twitter)](https://twitter.com/share?url=https%3A%2F%2Fwww.creative-tim.com%2Flive%2Fmaterial-dashboard-react-asp-net&text=Material%20Dashboard%20React%20Aspnet%20-%20Free%Aspnet%20Admin%20Template&via=%40creativetim%20&hashtags=react%20%20%23material-ui%20%23aspnet)
 
+## Project docs
+
+See `Docs/` for project instructions (including Next.js theme → React migration notes).
+
 
 
 ![version](https://img.shields.io/badge/version-1.0.0-blue.svg) ![license](https://img.shields.io/badge/license-MIT-blue.svg) [![GitHub issues open](https://img.shields.io/github/issues/creativetimofficial/material-dashboard-react-aspnet.svg?maxAge=2592000)]() [![GitHub issues closed](https://img.shields.io/github/issues-closed-raw/creativetimofficial/material-dashboard-react-aspnet.svg?maxAge=2592000)]() [![Join the chat at https://gitter.im/NIT-dgp/General](https://badges.gitter.im/NIT-dgp/General.svg)](https://gitter.im/creative-tim/material-dashboard?utm_source=share-link&utm_medium=link&utm_campaign=share-link) [![Chat](https://img.shields.io/badge/chat-on%20discord-7289da.svg)](https://discord.gg/E4aHAQy)
